@@ -1,0 +1,39 @@
+:root {
+  font: 100%/1.65 system-ui, sans-serif;
+  color: #20263b;
+  background: #f5f7fc;
+}
+
+body {
+  max-width: 42rem;
+  margin: 3rem auto;
+  padding: 0 1.25rem;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  border-bottom: 1px solid #b8c1d4;
+  padding-bottom: 0.75rem;
+}
+
+a {
+  color: #30468a;
+}
+
+[aria-current="page"] {
+  font-weight: 700;
+}
+
+h1, h2 {
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+}
+
+h2 {
+  font-size: 1.25rem;
+}
